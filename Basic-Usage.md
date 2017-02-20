@@ -12,7 +12,7 @@ class Welcome extends CI_Controller{
 			->select('fullname, age, salary')
 			->from('employees');
 
-		$t->datatable('tabel_buku')
+		$t->datatable('employees_table')
 			->column('Name', 'fullname')
 			->column('Age', 'age')
 			->column('Salary'', 'salary');
