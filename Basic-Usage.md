@@ -8,14 +8,12 @@ class Welcome extends CI_Controller{
 		$this->load->library('datatables');
 
 		$t = new Datatables;
-		$t->query_builder
-			->select('fullname, age, salary')
-			->from('employees');
+		$t->select('fullname, age, salary')->from('employees');
 
 		$t->datatable('employees_table')
 			->column('Name', 'fullname')
 			->column('Age', 'age')
-			->column('Salary'', 'salary');
+			->column('Salary', 'salary');
 
 		$t->init();
 
